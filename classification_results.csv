@@ -1,0 +1,3 @@
+Model,Accuracy
+RandomForestClassifier,0.8
+XGBoostClassifier,0.88
